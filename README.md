@@ -1,79 +1,53 @@
-
-Welcome to my Profile👋 
-==========================
+<img src="./horizon.svg" width="100%" alt="Abubakkar, full-stack developer. A fire lookout glows above a mountain valley at dusk.">
 
 <p align="center">
-   <a href="https://www.linkedin.com/in/abubakkarmit"><img height="40" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/linkedin.png?raw=true"></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/channel/UCxjMApHw-_h83H7HZwYrsig"><img width="45px" alt="Youtube" title="Youtube" src="https://i.imgur.com/qiXu7b2.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  
+  <strong><a href="https://abu-bakkar.netlify.app/">Explore my portfolio</a></strong> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/abubakkarmit">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:abubakkarmit@gmail.com">Email me</a>
 </p>
 
-I am a passionate and innovative software developer with hands-on experience in crafting dynamic, web-based applications and solutions. Driven by a focus on creating immersive, user-friendly, and feature-rich web applications, I bring a blend of technical expertise, creativity, and an eye for detail to every project. From designing and building websites from the ground up to enhancing existing platforms, I excel at delivering tailored, effective solutions that stand out. I am currently seeking an exciting opportunity as a full-stack developer, where I can leverage my skills to contribute to impactful and engaging web development projects.
+Hi, I’m **Abubakkar** 👋 I build web apps with Angular, React, and Node.js. My favorite part of software architecture is figuring out where state belongs. When you switch chat rooms, for example, what makes the old room stop sending you messages?
 
-* 🖥️  See my portfolio at [https://abu-bakkar.netlify.app/](http://abu-bakkar.netlify.app)
-* ✉️  You can contact me at [abubakkarmit@gmail.com](mailto:abubakkarmit@gmail.com)
-* 🧠  I'm learning Angular , React Js and Node Js
-* 💬 Ask me about Angular, React Js, Node Js, JavaScript and many more.
-* ⚡  ALONE WE CAN DO SO LITTLE, TOGETHER WE CAN DO SO MUCH.
+I’m **open to full-stack roles**. If you’re building something I could help with, [tell me about it](mailto:abubakkarmit@gmail.com).
 
+## Three projects to explore
 
+### [Real-time chat](https://github.com/abubakkariiui/javascript-firebase-chat) · JavaScript + Firebase
 
-### Skills
+Pick a username, join a room, and see new messages arrive as people send them. Firestore listens for changes in the current room and the browser remembers your username.
 
-<p align="left">
-<a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="50" height="50" alt="Redux" /></a>
+<details>
+<summary><strong>Debug it with me</strong>  ·  Why are messages from the last room still showing up?</summary>
 
+Imagine you switch from one room to another. The app clears the screen and starts listening to the new room. A moment later, someone posts in the old room and their message appears in your new conversation.
+
+**What’s still running?** The old Firestore listener. Clearing the screen removes the messages you can see, but the listener keeps receiving new ones.
+
+Firestore’s <code>onSnapshot()</code> returns a function that stops the listener. I save it as <code>this.unsub</code> and call it when you switch rooms.
+
+[See how getChats and updateRoom work together →](https://github.com/abubakkariiui/javascript-firebase-chat/blob/main/chat.js)
+
+</details>
+
+### [Game database](https://github.com/abubakkariiui/game-database) · Angular + TypeScript
+
+Browse a game collection, then open a title for a closer look. [Compare the two screens](https://github.com/abubakkariiui/game-database#readme) to see how the layout shifts from browsing to exploring one game.
+
+### [Expense tracker](https://github.com/abubakkariiui/expense-tracker-with-graph) · React
+
+Add an expense and see how it changes the spending chart. I built this course project to practice sharing state between a form, a list, and a chart. [Follow an expense through the code →](https://github.com/abubakkariiui/expense-tracker-with-graph/blob/main/src/App.js)
+
+## My toolkit
+
+- **Interface** · Angular, React, Redux, TypeScript, JavaScript, HTML, CSS, Sass
+- **Server** · Node.js, Express, .NET
+- **Data** · PostgreSQL, MongoDB, MySQL, Firebase, SQL Server, SQLite
+- **Design & development** · Figma, Material UI, Bootstrap, Git, Azure, C++
+
+---
+
+<p align="center">
+  <a href="https://www.youtube.com/channel/UCxjMApHw-_h83H7HZwYrsig">YouTube</a> &nbsp; · &nbsp;
+  <a href="https://github.com/abubakkariiui?tab=repositories">All repositories</a> &nbsp; · &nbsp;
+  <a href="https://www.buymeacoffee.com/abubakkarmit">Buy me a coffee</a>
 </p>
-
-### Frontend
-
-<a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="50" height="50" alt="Angular" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="50" height="50" alt="React" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="50" height="50" alt="HTML5" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="50" height="50" alt="Typescript" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="50" height="50" alt="CSS3" /></a>
-<a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="50" height="50" alt="Sass" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="50" height="50" alt="Bootstrap" /></a>
-<a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="50" height="50" alt="Material UI" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="50" height="50" alt="Javascript" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="50" height="50" alt="C++" /></a>
-
-
-### Backend
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="50" height="50" alt="NodeJS" /></a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="50" height="50" alt="Express" /></a>
-<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="50" height="50" alt=".NET" /></a>
-
-
-### Datebase
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="50" height="50" alt="MongoDB" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="50" height="50" alt="MySQL" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="50" height="50" alt="PostgreSQL" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="50" height="50" alt="Firebase" /></a>
-<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-</a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-
-
-### Tools
-<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="50" height="50"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="50" height="50"/> </a> 
-
-
-### Design
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="50" height="50" alt="Figma" /></a>
-
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/abubakkariiui" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="50" height="50" /></a> <a href="https://www.linkedin.com/in/abubakkarmit" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="50" height="50" /></a></p>
-
-<b>My GitHub Stats</b>
-
-<a href="https://www.github.com/abubakkariiui"><img src="https://github-readme-stats.vercel.app/api?username=abubakkariiui&show_icons=true&hide=&count_private=true&title_color=facc15&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="abubakkariiui's GitHub stats" /></a>
-
-
-### Support Me...
-
-<a href="https://www.buymeacoffee.com/abubakkarmit"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>

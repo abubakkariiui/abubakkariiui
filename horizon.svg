@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+  <title id="title">Abubakkar · Full-stack developer</title>
+  <defs>
+    <linearGradient id="sky" x2=".89" y2=".53">
+      <stop stop-color="#09152e"/>
+      <stop offset=".48" stop-color="#212651"/>
+      <stop offset=".78" stop-color="#905386"/>
+      <stop offset="1" stop-color="#ff9470"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffdb86"/>
+      <stop offset="1" stop-color="#ff8767" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pine" d="M0 0l-7 24 4-2-9 18 6-2-10 20 14-3v8h4v-8l14 3-10-20 6 2-9-18 4 2Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 25) scale(.7)"/>
+      <use href="#pine" x="17"/>
+      <use href="#pine" transform="translate(36 14) scale(.9)"/>
+      <use href="#pine" transform="translate(51 33) scale(.6)"/>
+    </g>
+    <path id="star" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .stars { animation: glow 4s ease-in-out infinite alternate }
+        @keyframes glow { to { opacity: .35 } }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="340" fill="url(#sky)"/>
+  <circle cx="860" cy="183" r="280" fill="url(#light)"/>
+  <circle cx="860" cy="183" r="70" fill="#ffedb0"/>
+  <g fill="#ffeec5" class="stars">
+    <use href="#star" x="533" y="63"/>
+    <use href="#star" x="728" y="94"/>
+    <use href="#star" x="926" y="36"/>
+    <use href="#star" x="185" y="42"/>
+    <circle cx="67" cy="74" r="2"/><circle cx="390" cy="58" r="1.6"/>
+    <circle cx="640" cy="116" r="2"/><circle cx="782" cy="42" r="1.8"/>
+    <circle cx="1100" cy="58" r="2"/><circle cx="578" cy="197" r="1.6"/>
+  </g>
+  <path fill="#ffe1b2" opacity=".65" d="M656 165h152l-32-4h-44l-15-4Zm224-24h138l-53-5h-28l-14 2Zm-64 48h140l-62-5Z"/>
+  <path fill="#935375" d="M410 304l229-98 28 3 76-38 66 39 27-9 20 5 107-50 88 35 149-76v225H410Z"/>
+  <path fill="#583c68" d="M310 321l244-72 62 1 106-39 62 26 22-3 52 13 90-34 79 9 173-62v180H310Z"/>
+  <path fill="#302953" d="M0 207l179 40 88-7 96 33 130-20 67 17 66-12 142 40 118-35 130-3 184-54v134H0Z"/>
+  <g fill="#0b142d">
+    <path d="M0 255q196 16 385 61l108-13 174 37h533V225l-157-2-60 14-48 29-52 6-69 32-102 36H0Z"/>
+    <use href="#grove" x="20" y="224"/>
+    <use href="#grove" transform="translate(90 245) scale(.7)"/>
+    <use href="#grove" x="205" y="242"/>
+    <use href="#grove" transform="translate(253 265) scale(.6)"/>
+    <use href="#grove" x="450" y="258"/>
+    <use href="#grove" x="852" y="242"/>
+    <use href="#grove" transform="translate(917 190) scale(1.2)"/>
+    <use href="#grove" transform="translate(1100 142) scale(1.5)"/>
+    <use href="#pine" transform="translate(1190 78) scale(2.8)"/>
+    <!-- Lookout cabin and support frame -->
+    <path d="M990 106l48-21 49 21h-10v41h-77v-41Z"/>
+    <path stroke="#0b142d" stroke-width="4" d="M1059 98V46m-7 14h14m-85 87h115m-110-5v-13h105v13" fill="none"/>
+    <path stroke="#0b142d" stroke-width="8" d="M1011 145l-13 94m68-94 13 90m-71-79 68 62m-8-62-67 65"/>
+    <path fill="#ffcb72" d="M1006 111h12v17h-12zm16 0h12v17h-12zm16 0h12v17h-12zm16 0h17v17h-17z"/>
+    <circle class="stars" cx="1059" cy="46" r="3.5" fill="#fff2c1"/>
+  </g>
+  <text x="72" y="155" fill="#fff9ef" font-family="Arial, sans-serif" font-size="100" font-weight="700" letter-spacing="-4">Abubakkar</text>
+  <text x="79" y="208" fill="#ffc7a0" font-family="monospace" font-size="29" letter-spacing="3">FULL-STACK DEVELOPER</text>
+</svg>
